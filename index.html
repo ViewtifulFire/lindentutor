@@ -314,7 +314,7 @@ button.btn{border:0;color:var(--on-kaki)}
 <div class="band" id="contact"><section class="w"><span class="eyebrow"><span class="en">Booking</span><span class="zh" lang="zh-Hant-TW">預約</span></span><h2><span class="en">Book a lesson</span><span class="zh" lang="zh-Hant-TW">預約上課</span></h2>
 <p class="lead"><span class="en">Choose a lesson, a day and a time, and send me your request by LINE or email. The lesson is booked once I have confirmed it. Nothing is stored on this page.</span><span class="zh" lang="zh-Hant-TW">選好課程、日期與時間，再透過 LINE 或電子郵件傳給我。經我回覆確認後，預約才算成立。本頁不會儲存您的任何資料。</span></p>
 <div class="reach">
-<div><h3><span class="en">Email</span><span class="zh" lang="zh-Hant-TW">電子郵件</span></h3><p>baumhackl.alex@gmail.com</p><a class="btn" target="_blank" rel="noopener" href="mailto:baumhackl.alex@gmail.com"><span class="en">Write an email</span><span class="zh" lang="zh-Hant-TW">寫信給我</span></a><button type="button" class="btn ghost" data-copy="baumhackl.alex@gmail.com"><span class="en">Copy address</span><span class="zh" lang="zh-Hant-TW">複製信箱</span></button></div>
+<div><h3><span class="en">Email</span><span class="zh" lang="zh-Hant-TW">電子郵件</span></h3><p>alexander.linden.tutor@gmail.com</p><a class="btn" target="_blank" rel="noopener" href="mailto:alexander.linden.tutor@gmail.com"><span class="en">Write an email</span><span class="zh" lang="zh-Hant-TW">寫信給我</span></a><button type="button" class="btn ghost" data-copy="alexander.linden.tutor@gmail.com"><span class="en">Copy address</span><span class="zh" lang="zh-Hant-TW">複製信箱</span></button></div>
 <div><h3>LINE</h3><p>ID: alex_baum94</p><a class="btn" target="_blank" rel="noopener" href="https://line.me/ti/p/~alex_baum94"><span class="en">Add me on LINE</span><span class="zh" lang="zh-Hant-TW">加我 LINE 好友</span></a><button type="button" class="btn ghost" data-copy="alex_baum94"><span class="en">Copy ID</span><span class="zh" lang="zh-Hant-TW">複製 ID</span></button></div>
 </div>
 <p id="said" class="hint" aria-live="polite"></p>
@@ -329,7 +329,7 @@ button.btn{border:0;color:var(--on-kaki)}
 <div><div class="cal"><div class="cal-head"><button type="button" id="prev" aria-label="Previous month">‹</button><strong id="month" aria-live="polite"></strong><button type="button" id="next" aria-label="Next month">›</button></div><div class="cal-grid" id="grid"></div></div>
 <label class="field"><span class="en">Your request</span><span class="zh" lang="zh-Hant-TW">您的預約訊息</span><textarea id="msg" rows="9" readonly></textarea></label>
 <p id="hint" class="hint" aria-live="polite"></p>
-<div class="btns"><button type="button" class="btn" id="copy"><span class="en">Copy for LINE</span><span class="zh" lang="zh-Hant-TW">複製後傳 LINE</span></button><a class="btn ghost" id="mail" target="_blank" rel="noopener" href="mailto:baumhackl.alex@gmail.com"><span class="en">Send by email</span><span class="zh" lang="zh-Hant-TW">用電子郵件傳送</span></a></div>
+<div class="btns"><button type="button" class="btn" id="copy"><span class="en">Copy for LINE</span><span class="zh" lang="zh-Hant-TW">複製後傳 LINE</span></button><a class="btn ghost" id="mail" target="_blank" rel="noopener" href="mailto:alexander.linden.tutor@gmail.com"><span class="en">Send by email</span><span class="zh" lang="zh-Hant-TW">用電子郵件傳送</span></a></div>
 </div></div></section></div>
 </main>
 
@@ -419,7 +419,7 @@ function msg(){
   const text=lines.join('\n'),ok=!!(picked&&time);
   $('msg').value=text;$('copy').disabled=!ok;$('mail').setAttribute('aria-disabled',!ok);
   $('mail').tabIndex=ok?0:-1;
-  $('mail').href='mailto:baumhackl.alex@gmail.com?subject='+encodeURIComponent(z?'課程預約':'Lesson request')+'&body='+encodeURIComponent(text);
+  $('mail').href='mailto:alexander.linden.tutor@gmail.com?subject='+encodeURIComponent(z?'課程預約':'Lesson request')+'&body='+encodeURIComponent(text);
   $('hint').textContent=ok?'':(z?'請先選擇日期與時間。':'Please choose a day and a time first.');
 }
 $('bk').addEventListener('input',msg);$('bk').addEventListener('change',msg);
